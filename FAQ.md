@@ -1,5 +1,3 @@
-Welcome to the roundcube_elfinder wiki!
-
 I would like to try to give some hints for installation and updates. 
 
 # How is the path to the folder displayed by the plugin in the GUI calculated?
