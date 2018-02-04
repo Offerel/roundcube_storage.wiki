@@ -1,0 +1,4 @@
+* Extract the downloaded archive into Roundcube’s plugin directory `<roundcube>/plugins/` and rename it to `storage`.
+* copy config.inc.php.dist to `config.inc.php`
+* change `$config['storage_basepath']` and `$config['storage_filespath']` in this config.inc.php. This defines, where the root for the filemanager starts. The final path is computed like `$config['storage_basepath'] + roundcube_username + $config['storage_filespath']`. If $config['storage_basepath'] = '/mnt/hdd/homes/' the username is user@yourdomain.com and $config['storage_filespath'] = '/files/', then the path results in `/mnt/hdd/homes/user@yourdomain.com/files/`
+* Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('storage');`
