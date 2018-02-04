@@ -1,3 +1,6 @@
+### v1.2.2
+ - Fix for button sometimes disabled in taskbar
+
 ### v1.2.1
  - Small fix for Classic skin
  
