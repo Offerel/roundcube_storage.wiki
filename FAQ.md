@@ -1,7 +1,7 @@
 I would like to try to give some hints for installation and updates. 
 
 # How is the path to the folder displayed by the plugin in the GUI calculated?
-The path consists of: `$config[' storage_basepath'] + Roundcube username + $config[' storage_filespath']`. This is an absolute path. This construct ensures that every user has his own folder. In addition, `$config[' storage_filespath']` ensures that the root directory of the user is not entered directly. If this is desired, you can leave this variable empty.
+The absolute path to the elFinder root is defined in: `$config[' storage_basepath']. This is an absolute path. Every user can hav its own folder. Use the variable %u for the username in the path.
 
 # How can I update elFinder?
 elFinder is located in the separate subfolder "elfinder" of the plugin. In principle, this folder can be overwritten with a newer elFinder version. However, since several files have been modified, some files will not be found after such an update.
